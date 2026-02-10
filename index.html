@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>See ‘N’ Say Storymaker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>See ‘N’ Say Storymaker</h1>
+    <p class="hint">Click buttons to build your story</p>
+
+    <section class="panel">
+      <div class="row">
+        <button id="whoBtn" type="button">Who</button>
+        <span id="whoText">---</span>
+      </div>
+
+      <div class="row">
+        <button id="didBtn" type="button">Did What</button>
+        <span id="didText">---</span>
+      </div>
+
+      <div class="row">
+        <button id="whatBtn" type="button">What Happened</button>
+        <span id="whatText">---</span>
+      </div>
+
+      <div class="row">
+        <button id="whereBtn" type="button">Where</button>
+        <span id="whereText">---</span>
+      </div>
+
+      <div class="row">
+        <button id="endBtn" type="button">Ending</button>
+        <span id="endText">---</span>
+      </div>
+
+      <div class="actions">
+        <button id="storyBtn" class="primary" type="button">Tell Story</button>
+        <button id="randomBtn" type="button">Random Story</button>
+        <button id="resetBtn" type="button">Reset</button>
+      </div>
+
+      <h2 class="storyTitle">Story</h2>
+      <p id="storyOutput" class="storyBox">Your story will appear here.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
