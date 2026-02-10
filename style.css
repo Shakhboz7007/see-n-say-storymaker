@@ -1,0 +1,70 @@
+body{
+  font-family: Arial, sans-serif;
+  padding: 30px;
+  background: #f6f7fb;
+}
+
+.app{
+  max-width: 700px;
+}
+
+.hint{
+  margin-top: 0;
+  opacity: 0.8;
+}
+
+.panel{
+  background: white;
+  padding: 18px;
+  border-radius: 14px;
+  border: 1px solid #ddd;
+}
+
+.row{
+  margin: 12px 0;
+}
+
+button{
+  padding: 8px 12px;
+  border: 1px solid #cfcfcf;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #fafafa;
+}
+
+button:hover{
+  background: #e9ecff;
+}
+
+.primary{
+  background: #3b5bff;
+  color: white;
+  border-color: #3b5bff;
+}
+
+.primary:hover{
+  background: #2f4fff;
+}
+
+span{
+  margin-left: 12px;
+  font-weight: bold;
+}
+
+.actions{
+  margin-top: 14px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.storyTitle{
+  margin: 18px 0 8px;
+}
+
+.storyBox{
+  padding: 12px;
+  background: #fcfcff;
+  border-radius: 12px;
+  border: 1px solid #eee;
+}
